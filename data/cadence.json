@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797096868,
+ "updated": 1797108657,
  "messages": [
+  {
+   "time": 1797106588,
+   "text": "Word from Libila has been completed successfully. A new mission, Whisper to help Libila, is now available!"
+  },
   {
    "time": 1797095650,
    "text": "The settlement of Kerb's Smithy has just been founded by Thorain."
