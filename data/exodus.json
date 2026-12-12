@@ -1,7 +1,15 @@
 {
  "server": "exodus",
- "updated": 1797050787,
+ "updated": 1797105047,
  "messages": [
+  {
+   "time": 1797103618,
+   "text": "Gthunter casts Rite of Spring. Followers of Vynora receive a blessing!"
+  },
+  {
+   "time": 1797103618,
+   "text": "As the Rite of Spring is completed, followers of Vynora may now receive a blessing!"
+  },
   {
    "time": 1797007755,
    "text": "A holy site of Vynora has been found and activated!"
