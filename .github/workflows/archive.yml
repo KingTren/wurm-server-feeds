@@ -1,0 +1,51 @@
+name: Archive server feeds
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-server-feeds
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and merge feeds
+        run: python scripts/archive.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          # Only messages changed -> commit. Otherwise refresh index.json at most every 30 min (heartbeat).
+          if git diff --cached --quiet -- data ':(exclude)data/index.json'; then
+            AGE=$(git show HEAD:data/index.json | python -c "import json,sys,time; print(int(time.time())-int(json.load(sys.stdin).get('updated',0)))")
+            if [ "$AGE" -lt 1800 ]; then
+              echo "No new messages; heartbeat not due (${AGE}s)"
+              exit 0
+            fi
+          fi
+          git commit -m "Update server feed archive"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 5
+          done
+          exit 1
