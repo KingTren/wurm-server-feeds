@@ -1,7 +1,11 @@
 {
  "server": "desertion",
- "updated": 1797050787,
+ "updated": 1797056187,
  "messages": [
+  {
+   "time": 1797055031,
+   "text": "Magranon's adventure has expired."
+  },
   {
    "time": 1796949730,
    "text": "Scary run to Magranon has been completed successfully."

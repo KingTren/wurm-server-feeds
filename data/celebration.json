@@ -1,7 +1,11 @@
 {
  "server": "celebration",
- "updated": 1797050851,
+ "updated": 1797056187,
  "messages": [
+  {
+   "time": 1797056077,
+   "text": "The settlement of Blackforge has just been disbanded."
+  },
   {
    "time": 1797050789,
    "text": "Quest from Libila has been completed successfully. A new mission, Last jest in aid of Libila, is now available!"
