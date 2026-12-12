@@ -1,0 +1,19 @@
+{
+  "affliction": "https://affliction.game.wurmonline.com/battles/server_feed.xml",
+  "cadence": "https://cadence.game.wurmonline.com/battles/server_feed.xml",
+  "celebration": "https://celebration.game.wurmonline.com/battles/server_feed.xml",
+  "chaos": "https://chaos.game.wurmonline.com/battles/server_feed.xml",
+  "defiance": "https://defiance.game.wurmonline.com/battles/server_feed.xml",
+  "deliverance": "https://deliverance.game.wurmonline.com/battles/server_feed.xml",
+  "desertion": "https://desertion.game.wurmonline.com/battles/server_feed.xml",
+  "elevation": "https://elevation.game.wurmonline.com/battles/server_feed.xml",
+  "exodus": "https://exodus.game.wurmonline.com/battles/server_feed.xml",
+  "harmony": "https://harmony.game.wurmonline.com/battles/server_feed.xml",
+  "independence": "https://independence.game.wurmonline.com/battles/server_feed.xml",
+  "jackal": "https://jackal.game.wurmonline.com/battles/server_feed.xml",
+  "melody": "https://melody.game.wurmonline.com/battles/server_feed.xml",
+  "pristine": "https://pristine.game.wurmonline.com/battles/server_feed.xml",
+  "release": "https://release.game.wurmonline.com/battles/server_feed.xml",
+  "serenity": "https://serenity.game.wurmonline.com/battles/server_feed.xml",
+  "xanadu": "https://xanadu.game.wurmonline.com/battles/server_feed.xml"
+}
