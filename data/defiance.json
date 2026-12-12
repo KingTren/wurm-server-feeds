@@ -1,7 +1,15 @@
 {
  "server": "defiance",
- "updated": 1797050787,
+ "updated": 1797084536,
  "messages": [
+  {
+   "time": 1797080113,
+   "text": "A roaming depot has appeared."
+  },
+  {
+   "time": 1797079892,
+   "text": "Fo summons the Deathcrawler minions."
+  },
   {
    "time": 1797041490,
    "text": "Wurm enters Golden Jungle"

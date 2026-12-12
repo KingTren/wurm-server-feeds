@@ -1,7 +1,11 @@
 {
  "server": "chaos",
- "updated": 1797062547,
+ "updated": 1797084536,
  "messages": [
+  {
+   "time": 1797084401,
+   "text": "Haulmak rumbles."
+  },
   {
    "time": 1797061892,
    "text": "Eglubiyet rumbles intensely."
