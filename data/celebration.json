@@ -1,7 +1,11 @@
 {
  "server": "celebration",
- "updated": 1797056187,
+ "updated": 1797100152,
  "messages": [
+  {
+   "time": 1797099213,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797056077,
    "text": "The settlement of Blackforge has just been disbanded."
