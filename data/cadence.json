@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797072111,
+ "updated": 1797076025,
  "messages": [
+  {
+   "time": 1797073410,
+   "text": "The settlement of Neshukay has just been founded by Kashnur."
+  },
   {
    "time": 1797068802,
    "text": "The settlement of Freetown has just been disbanded."
