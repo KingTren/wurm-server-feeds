@@ -1,7 +1,11 @@
 {
  "server": "harmony",
- "updated": 1797105047,
+ "updated": 1797139801,
  "messages": [
+  {
+   "time": 1797135628,
+   "text": "Quest in service of Magranon has been completed successfully. A new mission, Adventure to help Magranon, is now available!"
+  },
   {
    "time": 1797101138,
    "text": "The settlement of Ashfield has just been disbanded."
