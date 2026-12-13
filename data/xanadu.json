@@ -1,7 +1,11 @@
 {
  "server": "xanadu",
- "updated": 1797105047,
+ "updated": 1797125322,
  "messages": [
+  {
+   "time": 1797125224,
+   "text": "The Rift that has plagued Xanadu has been shut!"
+  },
   {
    "time": 1797103047,
    "text": "Magranon's trip has expired. A new mission, Deadly adventure to help Magranon, is now available!"

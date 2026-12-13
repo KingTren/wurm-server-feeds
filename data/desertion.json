@@ -1,7 +1,11 @@
 {
  "server": "desertion",
- "updated": 1797119756,
+ "updated": 1797125322,
  "messages": [
+  {
+   "time": 1797125065,
+   "text": "The settlement of Deragor has just been disbanded."
+  },
   {
    "time": 1797116950,
    "text": "Magranon's horror has been completed successfully."
