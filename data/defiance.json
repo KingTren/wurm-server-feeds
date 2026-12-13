@@ -1,7 +1,11 @@
 {
  "server": "defiance",
- "updated": 1797153479,
+ "updated": 1797158944,
  "messages": [
+  {
+   "time": 1797154288,
+   "text": "Pnut 42 has been destroyed."
+  },
   {
    "time": 1797147304,
    "text": "Celebration in aid of Fo has been completed successfully."
