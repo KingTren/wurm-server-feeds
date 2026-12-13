@@ -1,7 +1,11 @@
 {
  "server": "affliction",
- "updated": 1797116087,
+ "updated": 1797146792,
  "messages": [
+  {
+   "time": 1797146253,
+   "text": "Libila's whisper has expired."
+  },
   {
    "time": 1797112649,
    "text": "Celebration in service of Magranon has expired."
