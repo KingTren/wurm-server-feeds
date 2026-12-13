@@ -1,7 +1,15 @@
 {
  "server": "affliction",
- "updated": 1797162945,
+ "updated": 1797167079,
  "messages": [
+  {
+   "time": 1797165583,
+   "text": "The settlement of Hilltop has just been disbanded."
+  },
+  {
+   "time": 1797164022,
+   "text": "Congratulations! Crystal warhammers are now craftable thanks to the efforts made on Jackal!"
+  },
   {
    "time": 1797161855,
    "text": "Fo's joke has expired."
