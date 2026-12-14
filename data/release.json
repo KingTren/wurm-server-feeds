@@ -1,7 +1,11 @@
 {
  "server": "release",
- "updated": 1797176573,
+ "updated": 1797255458,
  "messages": [
+  {
+   "time": 1797253557,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797174520,
    "text": "Libila's final jest has expired. A new mission, Important lesson to help Libila, is now available!"
