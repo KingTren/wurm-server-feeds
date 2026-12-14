@@ -1,7 +1,19 @@
 {
  "server": "deliverance",
- "updated": 1797242284,
+ "updated": 1797249212,
  "messages": [
+  {
+   "time": 1797248264,
+   "text": "Fo's important test has been completed successfully. A new mission, Fo's heavy test, is now available!"
+  },
+  {
+   "time": 1797246642,
+   "text": "A new Rift has been reported!"
+  },
+  {
+   "time": 1797242257,
+   "text": "Fantastic lesson for Libila has expired. A new mission, Libila's whisper, is now available!"
+  },
   {
    "time": 1797237797,
    "text": "Magranon's final challenge for annihilation has been completed successfully. A new mission, Magranon's trip of humility, is now available!"
