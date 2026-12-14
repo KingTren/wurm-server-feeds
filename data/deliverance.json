@@ -1,7 +1,15 @@
 {
  "server": "deliverance",
- "updated": 1797249212,
+ "updated": 1797287771,
  "messages": [
+  {
+   "time": 1797285359,
+   "text": "The settlement of Asgard has just been founded by Valkeryies."
+  },
+  {
+   "time": 1797285003,
+   "text": "The settlement of Asgard has just been disbanded by Valkeryies."
+  },
   {
    "time": 1797248264,
    "text": "Fo's important test has been completed successfully. A new mission, Fo's heavy test, is now available!"
