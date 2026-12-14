@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797203354,
+ "updated": 1797242284,
  "messages": [
+  {
+   "time": 1797238794,
+   "text": "The settlement of Great View has just been founded by Ghanos."
+  },
   {
    "time": 1797202822,
    "text": "Libila's lesson has been completed successfully. A new mission, Libila's light run, is now available!"
