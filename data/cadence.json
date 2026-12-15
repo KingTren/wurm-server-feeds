@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797242284,
+ "updated": 1797302556,
  "messages": [
+  {
+   "time": 1797299832,
+   "text": "The settlement of Forest Fanatics has just been disbanded."
+  },
   {
    "time": 1797238794,
    "text": "The settlement of Great View has just been founded by Ghanos."
