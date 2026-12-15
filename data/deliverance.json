@@ -1,7 +1,19 @@
 {
  "server": "deliverance",
- "updated": 1797287771,
+ "updated": 1797339902,
  "messages": [
+  {
+   "time": 1797338826,
+   "text": "Reason: Weekly maintenance restart and small bugfixing update. Downtime should be less than 20 minutes. Patch notes: https://wurm.gg/PN15DEC2026"
+  },
+  {
+   "time": 1797338826,
+   "text": "5 minutes to shutdown. "
+  },
+  {
+   "time": 1797337327,
+   "text": "The server is shutting down in 30 minutes. Reason: Weekly maintenance restart and small bugfixing update. Downtime should be less than 20 minutes. Patch notes: https://wurm.gg/PN15DEC2026"
+  },
   {
    "time": 1797285359,
    "text": "The settlement of Asgard has just been founded by Valkeryies."
