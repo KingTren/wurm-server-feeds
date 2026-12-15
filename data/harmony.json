@@ -1,7 +1,11 @@
 {
  "server": "harmony",
- "updated": 1797308265,
+ "updated": 1797346536,
  "messages": [
+  {
+   "time": 1797341415,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797307163,
    "text": "The settlement of Harport has just been disbanded by Theoldguy."

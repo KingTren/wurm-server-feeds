@@ -1,7 +1,11 @@
 {
  "server": "deliverance",
- "updated": 1797339902,
+ "updated": 1797346536,
  "messages": [
+  {
+   "time": 1797344030,
+   "text": "Libila's whisper has been completed successfully. A new mission, Libila's mystery, is now available!"
+  },
   {
    "time": 1797338826,
    "text": "Reason: Weekly maintenance restart and small bugfixing update. Downtime should be less than 20 minutes. Patch notes: https://wurm.gg/PN15DEC2026"
