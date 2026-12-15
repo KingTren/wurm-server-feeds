@@ -1,7 +1,11 @@
 {
  "server": "jackal",
- "updated": 1797195537,
+ "updated": 1797367208,
  "messages": [
+  {
+   "time": 1797366578,
+   "text": "The settlement of Moonhaven has just been disbanded."
+  },
   {
    "time": 1797195011,
    "text": "The settlement of Wolve's Hollow has just been founded by Vasco."
