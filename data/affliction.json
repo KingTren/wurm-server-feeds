@@ -1,7 +1,11 @@
 {
  "server": "affliction",
- "updated": 1797167079,
+ "updated": 1797321490,
  "messages": [
+  {
+   "time": 1797315472,
+   "text": "Quest to Magranon has expired."
+  },
   {
    "time": 1797165583,
    "text": "The settlement of Hilltop has just been disbanded."

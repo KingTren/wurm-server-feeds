@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797314673,
+ "updated": 1797321490,
  "messages": [
+  {
+   "time": 1797316387,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797310136,
    "text": "Fo's dangerous lesson for concession has expired. A new mission, Fo's journey for thought, is now available!"
