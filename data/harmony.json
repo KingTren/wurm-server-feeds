@@ -1,7 +1,15 @@
 {
  "server": "harmony",
- "updated": 1797346536,
+ "updated": 1797357539,
  "messages": [
+  {
+   "time": 1797356265,
+   "text": "A holy site of Fo has been found and activated!"
+  },
+  {
+   "time": 1797354617,
+   "text": "The settlement of Tundra's Edge Teahouse has just been disbanded."
+  },
   {
    "time": 1797341415,
    "text": "A new Rift has been reported!"
