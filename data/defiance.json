@@ -1,7 +1,11 @@
 {
  "server": "defiance",
- "updated": 1797346536,
+ "updated": 1797371476,
  "messages": [
+  {
+   "time": 1797367281,
+   "text": "A roaming depot has appeared."
+  },
   {
    "time": 1797346306,
    "text": "Wurm enters Spring Valleys"
