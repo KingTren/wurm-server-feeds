@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797367208,
+ "updated": 1797375486,
  "messages": [
+  {
+   "time": 1797375300,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797364879,
    "text": "Libila's journey has been completed successfully. A new mission, Libila's important whisper, is now available!"
