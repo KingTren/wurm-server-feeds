@@ -1,7 +1,11 @@
 {
  "server": "affliction",
- "updated": 1797321490,
+ "updated": 1797387585,
  "messages": [
+  {
+   "time": 1797385134,
+   "text": "Folly to Fo has expired."
+  },
   {
    "time": 1797315472,
    "text": "Quest to Magranon has expired."
