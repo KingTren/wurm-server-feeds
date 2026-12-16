@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797428713,
+ "updated": 1797431685,
  "messages": [
+  {
+   "time": 1797430288,
+   "text": "The settlement of Powpow has just been disbanded."
+  },
   {
    "time": 1797427288,
    "text": "The settlement of Dolphin's Folly has just been disbanded."
