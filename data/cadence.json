@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797384457,
+ "updated": 1797390006,
  "messages": [
+  {
+   "time": 1797388282,
+   "text": "The settlement of Prometheus has just been disbanded."
+  },
   {
    "time": 1797382781,
    "text": "The settlement of Spooky Isle has just been disbanded."
