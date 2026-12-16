@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797419824,
+ "updated": 1797428713,
  "messages": [
+  {
+   "time": 1797427288,
+   "text": "The settlement of Dolphin's Folly has just been disbanded."
+  },
   {
    "time": 1797418286,
    "text": "The settlement of Caer Morwen has just been disbanded."
