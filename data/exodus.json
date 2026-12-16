@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797375486,
+ "updated": 1797392480,
  "messages": [
+  {
+   "time": 1797390303,
+   "text": "Celebration in honour of Fo has been completed successfully. A new mission, Fo's jest, is now available!"
+  },
   {
    "time": 1797375300,
    "text": "A new Rift has been reported!"
