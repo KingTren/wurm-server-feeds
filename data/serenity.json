@@ -1,7 +1,11 @@
 {
  "server": "serenity",
- "updated": 1797406797,
+ "updated": 1797448542,
  "messages": [
+  {
+   "time": 1797447384,
+   "text": "The Rift that has plagued Serenity has been shut!"
+  },
   {
    "time": 1797406734,
    "text": "Run to help Libila has expired."
