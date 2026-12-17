@@ -1,7 +1,11 @@
 {
  "server": "serenity",
- "updated": 1797518043,
+ "updated": 1797520885,
  "messages": [
+  {
+   "time": 1797518345,
+   "text": "Journey to Fo has been completed successfully."
+  },
   {
    "time": 1797517146,
    "text": "Magranon's run has expired."
