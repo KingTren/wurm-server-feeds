@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797485988,
+ "updated": 1797492879,
  "messages": [
+  {
+   "time": 1797491542,
+   "text": "The Rift that has plagued Cadence has been shut!"
+  },
   {
    "time": 1797484506,
    "text": "A Tribute to Magranon has been constructed at the rift! Magranon will now assist defenders."
