@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797466236,
+ "updated": 1797551890,
  "messages": [
+  {
+   "time": 1797550635,
+   "text": "The Rift that has plagued Exodus has been shut!"
+  },
   {
    "time": 1797464959,
    "text": "Imposing celebration in service of Vynora has been completed successfully. A new mission, Dangerous horror to Vynora, is now available!"
