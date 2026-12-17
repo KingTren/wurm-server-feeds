@@ -1,7 +1,11 @@
 {
  "server": "elevation",
- "updated": 1797428713,
+ "updated": 1797518043,
  "messages": [
+  {
+   "time": 1797517145,
+   "text": "Magranon's joke has expired."
+  },
   {
    "time": 1797427934,
    "text": "Battle Camp Farwalker has appeared."
