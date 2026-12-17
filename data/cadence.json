@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797496027,
+ "updated": 1797546299,
  "messages": [
+  {
+   "time": 1797545419,
+   "text": "Libila's light run has expired. A new mission, Folly in aid of Libila, is now available!"
+  },
   {
    "time": 1797493896,
    "text": "Magranon's scary joke has been completed successfully. A new mission, Horror of Magranon, is now available!"
