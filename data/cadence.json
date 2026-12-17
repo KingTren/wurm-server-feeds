@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797492879,
+ "updated": 1797496027,
  "messages": [
+  {
+   "time": 1797493896,
+   "text": "Magranon's scary joke has been completed successfully. A new mission, Horror of Magranon, is now available!"
+  },
   {
    "time": 1797491542,
    "text": "The Rift that has plagued Cadence has been shut!"
