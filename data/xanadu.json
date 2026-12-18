@@ -1,7 +1,11 @@
 {
  "server": "xanadu",
- "updated": 1797558207,
+ "updated": 1797597940,
  "messages": [
+  {
+   "time": 1797595278,
+   "text": "The settlement of Avalon has just been disbanded."
+  },
   {
    "time": 1797555159,
    "text": "Vynora's horror has been completed successfully. A new mission, Enigma in aid of Vynora, is now available!"
