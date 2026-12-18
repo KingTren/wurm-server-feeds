@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797620784,
+ "updated": 1797633701,
  "messages": [
+  {
+   "time": 1797632815,
+   "text": "The settlement of House Indoril has just been disbanded."
+  },
   {
    "time": 1797619167,
    "text": "Magranon's quest has been completed successfully. A new mission, Imposing adventure in aid of Magranon, is now available!"
