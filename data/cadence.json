@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797546299,
+ "updated": 1797578554,
  "messages": [
+  {
+   "time": 1797575220,
+   "text": "Horror of Magranon has been completed successfully. A new mission, Mystery to Magranon, is now available!"
+  },
   {
    "time": 1797545419,
    "text": "Libila's light run has expired. A new mission, Folly in aid of Libila, is now available!"
