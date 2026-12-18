@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797617675,
+ "updated": 1797620784,
  "messages": [
+  {
+   "time": 1797619167,
+   "text": "Magranon's quest has been completed successfully. A new mission, Imposing adventure in aid of Magranon, is now available!"
+  },
   {
    "time": 1797616089,
    "text": "Mystery to Magranon has been completed successfully. A new mission, Magranon's quest, is now available!"

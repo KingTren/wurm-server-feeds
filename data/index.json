@@ -1,124 +1,124 @@
 {
- "updated": 1797617675,
+ "updated": 1797620784,
  "servers": {
   "affliction": {
    "url": "https://affliction.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 14
   },
   "cadence": {
    "url": "https://cadence.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
-   "count": 52
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
+   "count": 53
   },
   "celebration": {
    "url": "https://celebration.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 23
   },
   "chaos": {
    "url": "https://chaos.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 104
   },
   "defiance": {
    "url": "https://defiance.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 154
   },
   "deliverance": {
    "url": "https://deliverance.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 33
   },
   "desertion": {
    "url": "https://desertion.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 16
   },
   "elevation": {
    "url": "https://elevation.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 42
   },
   "exodus": {
    "url": "https://exodus.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 35
   },
   "harmony": {
    "url": "https://harmony.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 36
   },
   "independence": {
    "url": "https://independence.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 32
   },
   "jackal": {
    "url": "https://jackal.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 17
   },
   "melody": {
    "url": "https://melody.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 38
   },
   "pristine": {
    "url": "https://pristine.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
-   "count": 34
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
+   "count": 35
   },
   "release": {
    "url": "https://release.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 25
   },
   "serenity": {
    "url": "https://serenity.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
    "count": 16
   },
   "xanadu": {
    "url": "https://xanadu.game.wurmonline.com/battles/server_feed.xml",
    "ok": true,
-   "last_success": 1797617675,
-   "last_attempt": 1797617675,
-   "count": 54
+   "last_success": 1797620784,
+   "last_attempt": 1797620784,
+   "count": 55
   }
  }
 }
