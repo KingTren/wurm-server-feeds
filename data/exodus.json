@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797558207,
+ "updated": 1797560906,
  "messages": [
+  {
+   "time": 1797558120,
+   "text": "The settlement of Isle Of Solace has just been disbanded."
+  },
   {
    "time": 1797557960,
    "text": "Jest from Magranon has expired. A new mission, First gesture in service of Magranon, is now available!"
