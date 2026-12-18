@@ -1,7 +1,15 @@
 {
  "server": "chaos",
- "updated": 1797523229,
+ "updated": 1797555175,
  "messages": [
+  {
+   "time": 1797554485,
+   "text": "Haulmak rumbles intensely."
+  },
+  {
+   "time": 1797553885,
+   "text": "Haulmak rumbles."
+  },
   {
    "time": 1797521940,
    "text": "Word from Libila has expired. A new mission, Libila's folly, is now available!"
