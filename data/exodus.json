@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797560906,
+ "updated": 1797611230,
  "messages": [
+  {
+   "time": 1797611148,
+   "text": "Fo's jest has been completed successfully. A new mission, Quest to Fo, is now available!"
+  },
   {
    "time": 1797558120,
    "text": "The settlement of Isle Of Solace has just been disbanded."
