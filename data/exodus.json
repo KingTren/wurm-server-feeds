@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797551890,
+ "updated": 1797558207,
  "messages": [
+  {
+   "time": 1797557960,
+   "text": "Jest from Magranon has expired. A new mission, First gesture in service of Magranon, is now available!"
+  },
   {
    "time": 1797550635,
    "text": "The Rift that has plagued Exodus has been shut!"
