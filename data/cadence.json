@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797633701,
+ "updated": 1797637466,
  "messages": [
+  {
+   "time": 1797636390,
+   "text": "The settlement of Acquisitions Incorporated has just been founded by Yugo."
+  },
   {
    "time": 1797632815,
    "text": "The settlement of House Indoril has just been disbanded."
