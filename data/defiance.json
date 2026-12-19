@@ -1,7 +1,15 @@
 {
  "server": "defiance",
- "updated": 1797670368,
+ "updated": 1797672356,
  "messages": [
+  {
+   "time": 1797671868,
+   "text": "The roaming depot has been looted by Oruzai."
+  },
+  {
+   "time": 1797671868,
+   "text": "The roaming depot has been looted."
+  },
   {
    "time": 1797669601,
    "text": "A light has appeared over the roaming depot."
