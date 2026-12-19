@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797712599,
+ "updated": 1797721629,
  "messages": [
+  {
+   "time": 1797721085,
+   "text": "First gesture in service of Magranon has been completed successfully. A new mission, Magranon's heavy run, is now available!"
+  },
   {
    "time": 1797710976,
    "text": "Libila's important whisper has expired. A new mission, Quest to help Libila, is now available!"
