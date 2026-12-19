@@ -1,7 +1,11 @@
 {
  "server": "defiance",
- "updated": 1797613615,
+ "updated": 1797648583,
  "messages": [
+  {
+   "time": 1797648001,
+   "text": "A roaming depot has appeared."
+  },
   {
    "time": 1797611398,
    "text": "Fantastic celebration in service of Magranon has been completed successfully."
