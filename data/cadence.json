@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797696929,
+ "updated": 1797706767,
  "messages": [
+  {
+   "time": 1797706447,
+   "text": "The settlement of Camp Whiskey has just been founded by Klingaman."
+  },
   {
    "time": 1797696637,
    "text": "Fo's strong trip has expired. A new mission, Fo's final run, is now available!"
