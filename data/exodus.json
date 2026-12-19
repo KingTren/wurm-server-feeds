@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797611230,
+ "updated": 1797646075,
  "messages": [
+  {
+   "time": 1797644494,
+   "text": "The settlement of Southern Whitestone Reach has just been founded by Lordradagon."
+  },
   {
    "time": 1797611148,
    "text": "Fo's jest has been completed successfully. A new mission, Quest to Fo, is now available!"
