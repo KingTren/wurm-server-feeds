@@ -1,7 +1,19 @@
 {
  "server": "cadence",
- "updated": 1797637466,
+ "updated": 1797693061,
  "messages": [
+  {
+   "time": 1797692562,
+   "text": "A holy site of Magranon has been found and activated!"
+  },
+  {
+   "time": 1797691991,
+   "text": "The settlement of Dinas Emrys has just been founded by Gunnthor."
+  },
+  {
+   "time": 1797691823,
+   "text": "The settlement of Dinas Emrys has just been disbanded by Gunnthor."
+  },
   {
    "time": 1797636390,
    "text": "The settlement of Acquisitions Incorporated has just been founded by Yugo."
