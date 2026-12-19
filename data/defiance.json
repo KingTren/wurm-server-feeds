@@ -1,7 +1,11 @@
 {
  "server": "defiance",
- "updated": 1797648583,
+ "updated": 1797670368,
  "messages": [
+  {
+   "time": 1797669601,
+   "text": "A light has appeared over the roaming depot."
+  },
   {
    "time": 1797648001,
    "text": "A roaming depot has appeared."
