@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797706767,
+ "updated": 1797752672,
  "messages": [
+  {
+   "time": 1797752333,
+   "text": "The settlement of Thorunium has just been founded by Allyna."
+  },
   {
    "time": 1797706447,
    "text": "The settlement of Camp Whiskey has just been founded by Klingaman."
