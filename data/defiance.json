@@ -1,7 +1,15 @@
 {
  "server": "defiance",
- "updated": 1797744682,
+ "updated": 1797746796,
  "messages": [
+  {
+   "time": 1797744727,
+   "text": "Libila enters The Fence"
+  },
+  {
+   "time": 1797744727,
+   "text": "Fo enters Loft Despair"
+  },
   {
    "time": 1797744020,
    "text": "Quest in service of Fo has expired."
