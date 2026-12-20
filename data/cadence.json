@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797795194,
+ "updated": 1797805467,
  "messages": [
+  {
+   "time": 1797804838,
+   "text": "The settlement of Mistgale has just been disbanded."
+  },
   {
    "time": 1797793836,
    "text": "The settlement of Executes has just been disbanded."
