@@ -1,7 +1,15 @@
 {
  "server": "independence",
- "updated": 1797749741,
+ "updated": 1797787591,
  "messages": [
+  {
+   "time": 1797786315,
+   "text": "Fraeyl casts Rite of Spring. Followers of Vynora receive a blessing!"
+  },
+  {
+   "time": 1797786315,
+   "text": "As the Rite of Spring is completed, followers of Vynora may now receive a blessing!"
+  },
   {
    "time": 1797747327,
    "text": "Xallo casts Ritual of the Sun. Magranon mends protections in the lands."
