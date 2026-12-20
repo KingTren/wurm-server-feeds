@@ -1,7 +1,11 @@
 {
  "server": "defiance",
- "updated": 1797807894,
+ "updated": 1797810264,
  "messages": [
+  {
+   "time": 1797808668,
+   "text": "A roaming depot has appeared."
+  },
   {
    "time": 1797805884,
    "text": "Strong word of Libila has been completed successfully."
