@@ -1,7 +1,11 @@
 {
  "server": "xanadu",
- "updated": 1797727799,
+ "updated": 1797730522,
  "messages": [
+  {
+   "time": 1797730130,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797726592,
    "text": "Celebration for Magranon has been completed successfully. A new mission, Light celebration to help Magranon, is now available!"
