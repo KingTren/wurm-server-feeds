@@ -1,7 +1,19 @@
 {
  "server": "elevation",
- "updated": 1797894200,
+ "updated": 1797896359,
  "messages": [
+  {
+   "time": 1797895650,
+   "text": "Merry Christmas and Happy Holidays! Anyone can gift items they've crafted at a Christmas tree and Santa will deliver those gifts to other players on the server. Santa's elves have also escaped: players with Premium time can help trap them with elf traps, and Santa might have extra gifts for those who do..."
+  },
+  {
+   "time": 1797895650,
+   "text": "You feel you temporarily gain knowledge faster."
+  },
+  {
+   "time": 1797895650,
+   "text": "You feel you temporarily have a higher chance to gain affinities."
+  },
   {
    "time": 1797893626,
    "text": "Reason: Quick hotfix for elves hiding a bit too well on some servers. Downtime should last about 15 minutes. We apologize for the disruption."
