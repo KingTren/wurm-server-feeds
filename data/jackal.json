@@ -1,7 +1,11 @@
 {
  "server": "jackal",
- "updated": 1797787591,
+ "updated": 1797855869,
  "messages": [
+  {
+   "time": 1797854815,
+   "text": "The server is shutting down in 30 minutes. Reason: Weekly maintenance restart and Christmas event preparations. Read the Christmas event announcement here: https://wurm.gg/Christmas2026"
+  },
   {
    "time": 1797784630,
    "text": "The settlement of Norn has just been disbanded by Norn."

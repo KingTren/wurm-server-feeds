@@ -1,7 +1,15 @@
 {
  "server": "affliction",
- "updated": 1797755179,
+ "updated": 1797855869,
  "messages": [
+  {
+   "time": 1797854815,
+   "text": "The server is shutting down in 30 minutes. Reason: Weekly maintenance restart and Christmas event preparations. Read the Christmas event announcement here: https://wurm.gg/Christmas2026"
+  },
+  {
+   "time": 1797853120,
+   "text": "The settlement of Weareback has just been disbanded."
+  },
   {
    "time": 1797753632,
    "text": "Libila has gathered the Powerful Jars required at Rusty Daggers. Libila now commands the Deathcrawler's minions!"

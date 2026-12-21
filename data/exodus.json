@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1797824441,
+ "updated": 1797855869,
  "messages": [
+  {
+   "time": 1797854815,
+   "text": "The server is shutting down in 30 minutes. Reason: Weekly maintenance restart and Christmas event preparations. Read the Christmas event announcement here: https://wurm.gg/Christmas2026"
+  },
   {
    "time": 1797821665,
    "text": "Fo's horror of treason has been completed successfully. A new mission, Fo's joke, is now available!"

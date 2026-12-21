@@ -1,7 +1,11 @@
 {
  "server": "harmony",
- "updated": 1797850312,
+ "updated": 1797855869,
  "messages": [
+  {
+   "time": 1797854815,
+   "text": "The server is shutting down in 30 minutes. Reason: Weekly maintenance restart and Christmas event preparations. Read the Christmas event announcement here: https://wurm.gg/Christmas2026"
+  },
   {
    "time": 1797849115,
    "text": "Strong jest in aid of Vynora has been completed successfully. A new mission, Vynora's final need for wealth, is now available!"
