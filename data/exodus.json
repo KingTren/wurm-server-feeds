@@ -1,7 +1,19 @@
 {
  "server": "exodus",
- "updated": 1797882183,
+ "updated": 1797894200,
  "messages": [
+  {
+   "time": 1797893626,
+   "text": "Reason: Quick hotfix for elves hiding a bit too well on some servers. Downtime should last about 15 minutes. We apologize for the disruption."
+  },
+  {
+   "time": 1797893626,
+   "text": "5 minutes to shutdown. "
+  },
+  {
+   "time": 1797892127,
+   "text": "The server is shutting down in 30 minutes. Reason: Quick hotfix for elves hiding a bit too well on some servers. Downtime should last about 15 minutes. We apologize for the disruption."
+  },
   {
    "time": 1797880216,
    "text": "You feel you temporarily gain knowledge faster."
