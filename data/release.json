@@ -1,7 +1,11 @@
 {
  "server": "release",
- "updated": 1797882183,
+ "updated": 1797887028,
  "messages": [
+  {
+   "time": 1797885140,
+   "text": "Gigantic trip to Libila has been completed successfully. A new mission, Light quest from Libila, is now available!"
+  },
   {
    "time": 1797880216,
    "text": "You feel you temporarily gain knowledge faster."

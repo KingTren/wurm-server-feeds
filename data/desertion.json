@@ -1,7 +1,11 @@
 {
  "server": "desertion",
- "updated": 1797882183,
+ "updated": 1797887028,
  "messages": [
+  {
+   "time": 1797886591,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797880216,
    "text": "You feel you temporarily gain knowledge faster."
