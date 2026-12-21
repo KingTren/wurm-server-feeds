@@ -1,7 +1,11 @@
 {
  "server": "elevation",
- "updated": 1797775974,
+ "updated": 1797835329,
  "messages": [
+  {
+   "time": 1797834579,
+   "text": "Magranon's challenge has expired."
+  },
   {
    "time": 1797775705,
    "text": "Bright whisper of Fo has been completed successfully."
