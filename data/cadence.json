@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797855869,
+ "updated": 1797879528,
  "messages": [
+  {
+   "time": 1797876861,
+   "text": "The settlement of Alchemist's Tower has just been disbanded."
+  },
   {
    "time": 1797854815,
    "text": "The server is shutting down in 30 minutes. Reason: Weekly maintenance restart and Christmas event preparations. Read the Christmas event announcement here: https://wurm.gg/Christmas2026"
