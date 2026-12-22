@@ -1,7 +1,11 @@
 {
  "server": "release",
- "updated": 1797967479,
+ "updated": 1797973037,
  "messages": [
+  {
+   "time": 1797972644,
+   "text": "Light quest from Libila has been completed successfully. A new mission, Libila's trip, is now available!"
+  },
   {
    "time": 1797965832,
    "text": "Fo's scary test has expired. A new mission, Fo's horror, is now available!"
