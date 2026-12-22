@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797970383,
+ "updated": 1797977521,
  "messages": [
+  {
+   "time": 1797975731,
+   "text": "The settlement of Timber Hearth has just been disbanded."
+  },
   {
    "time": 1797968005,
    "text": "The settlement of Graycoast has just been founded by Laenor."
