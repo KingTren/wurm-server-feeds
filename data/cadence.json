@@ -1,7 +1,23 @@
 {
  "server": "cadence",
- "updated": 1797915307,
+ "updated": 1797940192,
  "messages": [
+  {
+   "time": 1797939488,
+   "text": "The server shut down: Reason: Quick server restart with some stability fixes. We apologize for the disruption. Servers should be down for around 15 minutes."
+  },
+  {
+   "time": 1797939191,
+   "text": "Reason: Quick server restart with some stability fixes. We apologize for the disruption. Servers should be down for around 15 minutes."
+  },
+  {
+   "time": 1797939191,
+   "text": "5 minutes to shutdown. "
+  },
+  {
+   "time": 1797937692,
+   "text": "The server is shutting down in 30 minutes. Reason: Quick server restart with some stability fixes. We apologize for the disruption. Servers should be down for around 15 minutes."
+  },
   {
    "time": 1797912640,
    "text": "The settlement of New Dusk has just been founded by Johnrainin."
