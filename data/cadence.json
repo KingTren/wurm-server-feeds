@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1797967479,
+ "updated": 1797970383,
  "messages": [
+  {
+   "time": 1797968005,
+   "text": "The settlement of Graycoast has just been founded by Laenor."
+  },
   {
    "time": 1797965229,
    "text": "The settlement of Mahr has just been disbanded."

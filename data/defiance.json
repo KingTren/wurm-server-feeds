@@ -1,7 +1,11 @@
 {
  "server": "defiance",
- "updated": 1797967479,
+ "updated": 1797970383,
  "messages": [
+  {
+   "time": 1797969251,
+   "text": "A roaming depot has appeared."
+  },
   {
    "time": 1797966350,
    "text": "Battle Camp Farwalker has appeared."
