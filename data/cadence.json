@@ -1,7 +1,15 @@
 {
  "server": "cadence",
- "updated": 1797963800,
+ "updated": 1797967479,
  "messages": [
+  {
+   "time": 1797965229,
+   "text": "The settlement of Mahr has just been disbanded."
+  },
+  {
+   "time": 1797964077,
+   "text": "The settlement of Aethelred's Rest has just been founded by Aethelredwright."
+  },
   {
    "time": 1797962229,
    "text": "Imposing adventure in aid of Magranon has expired. A new mission, Whisper of Magranon, is now available!"
