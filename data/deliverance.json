@@ -1,7 +1,11 @@
 {
  "server": "deliverance",
- "updated": 1797979801,
+ "updated": 1798030434,
  "messages": [
+  {
+   "time": 1798029638,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797978722,
    "text": "Fo's bright challenge has been completed successfully. A new mission, Fo's paradoxical laughter, is now available!"
