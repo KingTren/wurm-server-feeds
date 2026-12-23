@@ -1,7 +1,11 @@
 {
  "server": "release",
- "updated": 1797973037,
+ "updated": 1798036684,
  "messages": [
+  {
+   "time": 1798034626,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1797972644,
    "text": "Light quest from Libila has been completed successfully. A new mission, Libila's trip, is now available!"
