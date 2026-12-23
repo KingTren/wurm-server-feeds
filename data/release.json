@@ -1,7 +1,23 @@
 {
  "server": "release",
- "updated": 1798036684,
+ "updated": 1798039673,
  "messages": [
+  {
+   "time": 1798038908,
+   "text": "Boppit casts Ritual of the Sun. Magranon mends protections in the lands."
+  },
+  {
+   "time": 1798038908,
+   "text": "As the Ritual of the Sun is completed, followers of Magranon may now receive a blessing!"
+  },
+  {
+   "time": 1798038458,
+   "text": "Ksiedzu casts Rite of Spring. Followers of Vynora receive a blessing!"
+  },
+  {
+   "time": 1798038458,
+   "text": "As the Rite of Spring is completed, followers of Vynora may now receive a blessing!"
+  },
   {
    "time": 1798034626,
    "text": "A new Rift has been reported!"
