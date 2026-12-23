@@ -1,7 +1,11 @@
 {
  "server": "deliverance",
- "updated": 1798030434,
+ "updated": 1798066408,
  "messages": [
+  {
+   "time": 1798065793,
+   "text": "The settlement of Vega has just been founded by Contestani."
+  },
   {
    "time": 1798029638,
    "text": "A new Rift has been reported!"
