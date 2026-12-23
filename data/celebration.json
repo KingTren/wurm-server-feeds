@@ -1,7 +1,11 @@
 {
  "server": "celebration",
- "updated": 1798054316,
+ "updated": 1798056785,
  "messages": [
+  {
+   "time": 1798054401,
+   "text": "The Rift that has plagued Celebration has been shut!"
+  },
   {
    "time": 1798051582,
    "text": "The settlement of Ermaevor Sanctum has just been disbanded."
