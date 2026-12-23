@@ -1,7 +1,11 @@
 {
  "server": "serenity",
- "updated": 1798016148,
+ "updated": 1798054316,
  "messages": [
+  {
+   "time": 1798052269,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1798013229,
    "text": "Libila's test has expired."
