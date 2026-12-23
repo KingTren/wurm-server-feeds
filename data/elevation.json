@@ -1,7 +1,11 @@
 {
  "server": "elevation",
- "updated": 1798002830,
+ "updated": 1798016148,
  "messages": [
+  {
+   "time": 1798013232,
+   "text": "Libila's whisper has expired."
+  },
   {
    "time": 1797999760,
    "text": "Battle Camp Farwalker has appeared."
