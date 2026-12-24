@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1798116308,
+ "updated": 1798156191,
  "messages": [
+  {
+   "time": 1798155529,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1798114540,
    "text": "The Wellspring of Knowledge has disappeared from this reality, granting Vynora its power!"
