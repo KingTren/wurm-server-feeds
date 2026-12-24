@@ -1,7 +1,11 @@
 {
  "server": "jackal",
- "updated": 1798136333,
+ "updated": 1798139589,
  "messages": [
+  {
+   "time": 1798139081,
+   "text": "The settlement of Gulag has just been disbanded."
+  },
   {
    "time": 1798135080,
    "text": "The settlement of Starfall has just been disbanded by Kohle."
