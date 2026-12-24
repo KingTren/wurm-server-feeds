@@ -1,7 +1,11 @@
 {
  "server": "melody",
- "updated": 1798122721,
+ "updated": 1798128856,
  "messages": [
+  {
+   "time": 1798128216,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1798119987,
    "text": "First celebration of Libila has been completed successfully. A new mission, Libila's gigantic challenge, is now available!"
