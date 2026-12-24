@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1798033843,
+ "updated": 1798097714,
  "messages": [
+  {
+   "time": 1798096561,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1798031887,
    "text": "A holy site of Vynora has been found and activated!"
