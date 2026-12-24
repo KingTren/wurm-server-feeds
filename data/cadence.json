@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1798110715,
+ "updated": 1798151234,
  "messages": [
+  {
+   "time": 1798150463,
+   "text": "The settlement of Squeaky has just been founded by Suong."
+  },
   {
    "time": 1798110486,
    "text": "Joke from Vynora has been completed successfully. A new mission, Vynora's tears, is now available!"
