@@ -1,7 +1,11 @@
 {
  "server": "harmony",
- "updated": 1798110715,
+ "updated": 1798125823,
  "messages": [
+  {
+   "time": 1798123760,
+   "text": "A new Rift has been reported!"
+  },
   {
    "time": 1798108143,
    "text": "The settlement of Old Lorette has just been disbanded."
