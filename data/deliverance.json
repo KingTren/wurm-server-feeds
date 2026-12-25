@@ -1,7 +1,11 @@
 {
  "server": "deliverance",
- "updated": 1798206137,
+ "updated": 1798237979,
  "messages": [
+  {
+   "time": 1798237403,
+   "text": "The settlement of Draggos Harbor has just been founded by Baldaegar."
+  },
   {
    "time": 1798205626,
    "text": "The Rift that has plagued Deliverance has been shut!"
