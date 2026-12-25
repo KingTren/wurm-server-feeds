@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1798151234,
+ "updated": 1798183097,
  "messages": [
+  {
+   "time": 1798179474,
+   "text": "Challenge for Libila has been completed successfully. A new mission, Marked quest to help Libila, is now available!"
+  },
   {
    "time": 1798150463,
    "text": "The settlement of Squeaky has just been founded by Suong."
