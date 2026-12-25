@@ -1,7 +1,11 @@
 {
  "server": "cadence",
- "updated": 1798183097,
+ "updated": 1798206137,
  "messages": [
+  {
+   "time": 1798204262,
+   "text": "The settlement of Marigold Manor has just been disbanded."
+  },
   {
    "time": 1798179474,
    "text": "Challenge for Libila has been completed successfully. A new mission, Marked quest to help Libila, is now available!"
