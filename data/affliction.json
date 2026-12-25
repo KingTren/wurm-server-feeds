@@ -1,7 +1,11 @@
 {
  "server": "affliction",
- "updated": 1798131747,
+ "updated": 1798179009,
  "messages": [
+  {
+   "time": 1798178601,
+   "text": "The settlement of Darken has just been founded by Darkbosch."
+  },
   {
    "time": 1798129048,
    "text": "Enigma to Magranon has expired."
