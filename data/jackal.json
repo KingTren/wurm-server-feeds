@@ -1,7 +1,15 @@
 {
  "server": "jackal",
- "updated": 1798175804,
+ "updated": 1798231473,
  "messages": [
+  {
+   "time": 1798231091,
+   "text": "The settlement of Deepwater Haven has just been disbanded."
+  },
+  {
+   "time": 1798230103,
+   "text": "The settlement of Last Stand has just been founded by Tasiel."
+  },
   {
    "time": 1798175085,
    "text": "The settlement of Finally has just been disbanded."
