@@ -1,7 +1,11 @@
 {
  "server": "elevation",
- "updated": 1798113330,
+ "updated": 1798259347,
  "messages": [
+  {
+   "time": 1798258660,
+   "text": "Fo's heavy quest has expired."
+  },
   {
    "time": 1798110778,
    "text": "The sky darkens as someone starts to recharge the Mouth of Vynora at the Altar of Three."
