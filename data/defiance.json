@@ -1,7 +1,15 @@
 {
  "server": "defiance",
- "updated": 1798254026,
+ "updated": 1798256674,
  "messages": [
+  {
+   "time": 1798255181,
+   "text": "The roaming depot has been looted by Ism."
+  },
+  {
+   "time": 1798255181,
+   "text": "The roaming depot has been looted."
+  },
   {
    "time": 1798252704,
    "text": "A roaming depot has appeared."
