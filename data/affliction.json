@@ -1,7 +1,11 @@
 {
  "server": "affliction",
- "updated": 1798259347,
+ "updated": 1798273498,
  "messages": [
+  {
+   "time": 1798273065,
+   "text": "Libila's first adventure has expired."
+  },
   {
    "time": 1798258663,
    "text": "Tears to help Fo has expired."
