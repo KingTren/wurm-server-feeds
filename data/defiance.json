@@ -1,7 +1,11 @@
 {
  "server": "defiance",
- "updated": 1798240216,
+ "updated": 1798254026,
  "messages": [
+  {
+   "time": 1798252704,
+   "text": "A roaming depot has appeared."
+  },
   {
    "time": 1798238247,
    "text": "Fo lets loose the Deathcrawler minions."
