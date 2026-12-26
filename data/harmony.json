@@ -1,7 +1,11 @@
 {
  "server": "harmony",
- "updated": 1798293688,
+ "updated": 1798299791,
  "messages": [
+  {
+   "time": 1798299516,
+   "text": "The Rift that has plagued Harmony has been shut!"
+  },
   {
    "time": 1798293298,
    "text": "A Tribute to Vynora has been completed at the rift! Vynora will now assist defenders."
