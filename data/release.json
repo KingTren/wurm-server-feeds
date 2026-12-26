@@ -1,7 +1,11 @@
 {
  "server": "release",
- "updated": 1798211807,
+ "updated": 1798291439,
  "messages": [
+  {
+   "time": 1798288650,
+   "text": "The settlement of Solitude Docks has just been disbanded."
+  },
   {
    "time": 1798211590,
    "text": "The Rift that has plagued Release has been shut!"

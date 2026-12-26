@@ -1,7 +1,11 @@
 {
  "server": "exodus",
- "updated": 1798267575,
+ "updated": 1798291439,
  "messages": [
+  {
+   "time": 1798289390,
+   "text": "A holy site of Magranon has been found and activated!"
+  },
   {
    "time": 1798265500,
    "text": "A Tribute to Magranon has been constructed at the rift! Magranon will now assist defenders."
